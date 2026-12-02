@@ -1,8 +1,8 @@
 # 🌻 Sunpetal Hollow
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-best--gardening--game--20261201--2200-7c3aed)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![make.fun reward](https://img.shields.io/badge/reward-%24100%20shared%20by%20top%2050-2ea043)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![make.fun judge](https://img.shields.io/badge/judged%20by-AI%20pairwise%20judge-orange)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/ixuxoinzo/best-gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/ixuxoinzo/best-gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete, original 2D canvas gardening game. Tend a little garden through
 the seasons: plant seeds in 12 beds, water them, watch them grow through four
@@ -56,5 +56,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 MIT licensed. An entry for make.fun's
-[best gardening game](https://make.fun/c/best-gardening-game-20261201-2200)
+[best gardening game](https://make.fun/bounty/best-gardening-game-20261201-2200)
 bounty.
