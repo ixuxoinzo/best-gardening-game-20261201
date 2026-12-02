@@ -3,7 +3,7 @@
 // this repository to the output directory and writes dossier.json there
 // with buildDossier from vendor/makefun-game.ts. Node 22, stdlib only.
 
-import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
@@ -23,8 +23,13 @@ function copyTree(name: string): void {
 }
 
 // A clean output directory keeps the two grader runs byte-identical.
-rmSync(outputDir, { recursive: true, force: true });
+// Never remove the output directory itself: in the grader it is a mount
+// point (/output) and removing it fails with EACCES. Create it if needed,
+// then clear only its entries.
 mkdirSync(outputDir, { recursive: true });
+for (const entry of readdirSync(outputDir)) {
+  rmSync(join(outputDir, entry), { recursive: true, force: true });
+}
 
 copyTree('game');
 copyTree('screenshots');
